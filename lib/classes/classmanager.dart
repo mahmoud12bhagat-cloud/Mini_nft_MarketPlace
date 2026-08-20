@@ -1,14 +1,17 @@
 import 'package:flutter/cupertino.dart';
+import 'package:mini_nft_marketplace/pages/home.dart';
 import 'package:mini_nft_marketplace/pages/onboardingpage.dart';
 
 class ManagerRoute {
   static Map<String, WidgetBuilder> route = {
     RouteName.routeName: (context) => Onboardingpage(),
+    RouteName.homePage: (context) => Home(),
   };
 }
 
 class RouteName {
   static const routeName = "Onboardingpage";
+  static const homePage = "Home";
 }
 
 class Images {

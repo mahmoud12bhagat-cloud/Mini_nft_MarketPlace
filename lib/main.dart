@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      initialRoute: RouteName.routeName,
+      initialRoute: RouteName.homePage,
       routes: ManagerRoute.route,
     );
   }
