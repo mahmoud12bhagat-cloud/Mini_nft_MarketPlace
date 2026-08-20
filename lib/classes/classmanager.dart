@@ -18,3 +18,7 @@ class Images {
   static const String backgroundImage =
       "assets/images/javier-miranda-MrWOCGKFVDg-unsplash 1.png";
 }
+
+class StringTitles {
+  static const homtTitle = "NFT Marketplace";
+}

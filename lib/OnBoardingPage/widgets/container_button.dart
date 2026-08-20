@@ -12,7 +12,9 @@ class ContainerButton extends StatelessWidget {
         shape: RoundedRectangleBorder(borderRadius: Radius.circular),
         backgroundColor: LinearColors.buttonColor.withOpacity(0.1),
       ),
-      onPressed: () {},
+      onPressed: () {
+        Navigator.pushNamed(context, "Home");
+      },
       child: Text(
         "Get started now",
         style: TextStyle(
