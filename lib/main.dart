@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:mini_nft_marketplace/classes/classmanager.dart';
+import 'package:mini_nft_marketplace/pages/OnBoardingPage/onboardingpage.dart';
+import 'package:mini_nft_marketplace/pages/home/home.dart';
+import 'package:mini_nft_marketplace/routes/my_app_routes.dart';
 
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -11,9 +13,9 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      initialRoute: RouteNames.onBoardingPageRoute,
       debugShowCheckedModeBanner: false,
-      initialRoute: RouteName.routeName,
-      routes: ManagerRoute.route,
+      routes: MyAppRoutes.routes,
     );
   }
 }
