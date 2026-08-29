@@ -7,4 +7,5 @@ class AppColors {
   static const Color backGroundForOnBoardingPage_2 = Color(0xff5C609B);
   static const Color backGroundForContainer = Color(0xff97A9F6);
   static const Color white = Colors.white;
+  static const Color black = Colors.black;
 }
