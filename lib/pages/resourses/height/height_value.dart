@@ -5,4 +5,5 @@ class HeightValue {
   static const double h190 = 190;
   static const double h168 = 168;
   static const double h230 = 230;
+  static const double h44 = 44;
 }
